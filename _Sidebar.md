@@ -9,7 +9,7 @@
 2. 디자인
 
 > * [BI](https://github.com/daahunii/DVM_project/wiki/BI)
-> * UI/UX
+> * [UI / UX](https://github.com/daahunii/DVM_project/wiki/UI-UX)
 > * 리소스
 
 3. 협업
