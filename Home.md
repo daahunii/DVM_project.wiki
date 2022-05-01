@@ -7,23 +7,25 @@
 
 목차
 
-0. Home
+0. [Home](https://github.com/daahunii/DVM_project/wiki)
 
 1. 서비스
-* 서비스 상세
-* 사용 가이드
+
+> * [서비스 상세](https://github.com/daahunii/DVM_project/wiki/서비스-상세)
+> * [사용 가이드](https://github.com/daahunii/DVM_project/wiki/사용-가이드)
+> * [기술 상세](https://github.com/daahunii/DVM_project/wiki/기술-상세)
 
 2. 디자인
 
-BI
-UI/UX
-리소스
+> * BI
+> * UI/UX
+> * 리소스
 
 3. 협업
 
-개발일지
-협업 컨벤션
-프로젝트 참여자
+> * 개발일지
+> * 협업 컨벤션
+> * 프로젝트 참여자
 
 4. 회고
 
