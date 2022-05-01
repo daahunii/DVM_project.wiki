@@ -12,7 +12,6 @@
 1. 서비스
 
 > * [서비스 상세](https://github.com/daahunii/DVM_project/wiki/서비스-상세)
-> * [사용 가이드](https://github.com/daahunii/DVM_project/wiki/사용-가이드)
 > * [기술 상세](https://github.com/daahunii/DVM_project/wiki/기술-상세)
 
 2. 디자인
