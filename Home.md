@@ -17,19 +17,17 @@
 
 2. 디자인
 
-> * BI
-> * UI/UX
-> * 리소스
+> * [BI](https://github.com/daahunii/DVM_project/wiki/BI)
+> * [UI / UX](https://github.com/daahunii/DVM_project/wiki/UI-UX)
 
 3. 협업
 
 > * 개발일지
-> * 협업 컨벤션
 > * 프로젝트 참여자
 
 4. 회고
 
-Who Are We
+**Who Are We**
 
-정다훈 (daahunii)
-정승욱 (swjung0826)
+* 정다훈 (daahunii)
+* 정승욱 (swjung0826)
