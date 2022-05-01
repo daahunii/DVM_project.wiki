@@ -10,12 +10,10 @@
 
 > * [BI](https://github.com/daahunii/DVM_project/wiki/BI)
 > * [UI / UX](https://github.com/daahunii/DVM_project/wiki/UI-UX)
-> * 리소스
 
 3. 협업
 
 > * 개발일지
-> * 협업 컨벤션
 > * 프로젝트 참여자
 
 4. 회고
