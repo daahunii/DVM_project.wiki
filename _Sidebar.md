@@ -8,7 +8,7 @@
 
 2. 디자인
 
-> * BI
+> * [BI](https://github.com/daahunii/DVM_project/wiki/BI)
 > * UI/UX
 > * 리소스
 
