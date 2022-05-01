@@ -22,8 +22,8 @@
 
 3. 협업
 
-> * 개발일지
-> * 프로젝트 참여자
+> * [개발일지](https://github.com/daahunii/DVM_project/wiki/개발일지)
+> * [프로젝트 참여자](https://github.com/daahunii/DVM_project/wiki/프로젝트-참여자)
 
 4. 회고
 
