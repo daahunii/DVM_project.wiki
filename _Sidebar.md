@@ -19,8 +19,3 @@
 > * [프로젝트 참여자](https://github.com/daahunii/DVM_project/wiki/프로젝트-참여자)
 
 4. 회고
-
-**Who Are We**
-
-* 정다훈 (daahunii)
-* 정승욱 (swjung0826)
